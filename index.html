@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Voice Assistant</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎤</text></svg>">
+    <meta name="theme-color" content="#0a0a0a">
+</head>
+<body>
+    <div class="app">
+        <div class="status">
+            <div class="status-text" id="statusText">Tap the mic to speak</div>
+            <div class="status-indicator" id="statusIndicator"></div>
+        </div>
+        
+        <div class="mic-container" id="micContainer">
+            <button class="mic-button" id="micButton">
+                <div class="mic-icon">🎤</div>
+                <div class="mic-pulse" id="micPulse"></div>
+            </button>
+        </div>
+        
+        <div class="chat-container" id="chatContainer">
+            <div class="chat-messages" id="chatMessages"></div>
+        </div>
+    </div>
+    
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+    <script src="script-enhanced.js"></script>
+</body>
+</html>
